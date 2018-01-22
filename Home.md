@@ -1,4 +1,4 @@
-![](https://pixabay.com/fr/retouche-d-image-ebv-unleashed-101040/)
+
 <<taxawou kou febar>> est un site spécialement dédié a la sante au Sénégal .
 Souvent dans notre pays les personnes ne savent pas quoi faire quand une personne est en danger.
 on arrive pas aussi a savoir les jours de la semaine ou on pourra faire des radions des analyses etc. 
