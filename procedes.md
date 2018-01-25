@@ -1,2 +1,0 @@
-pour coder le site ou aura besoin de html/css,de php,de javascript ,de bootstrap,et de ajax;
-Pour les informations on aura besoin de partir dans les hôpitaux demander des informations ,prendre des photos  
