@@ -1,1 +1,5 @@
-Taxawou kou febar offre des explications sur comment apporter les premiers secours a une personne en danger (des explications détaillées avec des vidéos), propose une orientation aux malades vers les hôpitaux selon leur maladie leurs évitant ainsi les vas et viens (ainsi on pourra y vérifier les jours de radios, de dialyse, de IRM etc de certains hôpitaux, et comment faire pour prendre rendez-vous). Il comporte aussi un forum de partage et de conseils (ainsi les malades pourront profiter de l’expérience d’autres qui s’en sont sortis) et permet aux bonnes volontés de la médecine de faire des publications (donnant des conseils de vie etc).
+BONJOUR LA SANTEest un site web  offrant les services suivants:
+- des explications sur comment apporter les premiers secours a une personne en danger
+-une orientation aux malades vers les hôpitaux selon leur maladie et leurs besoins
+- un forum de partage et de conseils 
+- un lieu de publication aux bonnes volontés 
