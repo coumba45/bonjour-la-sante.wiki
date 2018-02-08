@@ -5,3 +5,4 @@ BONJOUR LA SANTEest un site web  offrant les services suivants:
 - un lieu de publication aux bonnes volontés 
 -des informations sur les pharmacies qui sont de gardes dans certaines zones;
 -des informations  sur la disponibilité des médicaments rares et importants dans les pharmacies
+
